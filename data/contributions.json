@@ -1,10 +1,32 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-11-29T10:29:15Z",
+  "fetchedAt": "2026-11-30T11:41:24Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
+    {
+      "repository": "python-injector/injector",
+      "number": 333,
+      "title": "Fix implicit ProviderOf lookup in child injectors",
+      "url": "https://github.com/python-injector/injector/pull/333",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-11-06T11:20:59Z",
+      "updatedAt": "2026-11-30T11:25:58Z",
+      "mergedAt": null
+    },
+    {
+      "repository": "multica-ai/multica",
+      "number": 9774,
+      "title": "fix(workflows): explain handoff enqueue decisions (BOYF-166)",
+      "url": "https://github.com/multica-ai/multica/pull/9774",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-10-31T19:22:33Z",
+      "updatedAt": "2026-11-30T07:10:48Z",
+      "mergedAt": null
+    },
     {
       "repository": "YunYouJun/air-conditioner",
       "number": 191,
@@ -468,17 +490,6 @@
       "mergedAt": null
     },
     {
-      "repository": "python-injector/injector",
-      "number": 333,
-      "title": "Fix implicit ProviderOf lookup in child injectors",
-      "url": "https://github.com/python-injector/injector/pull/333",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-06T11:20:59Z",
-      "updatedAt": "2026-11-11T21:26:10Z",
-      "mergedAt": null
-    },
-    {
       "repository": "multica-ai/multica",
       "number": 10435,
       "title": "feat(runs): show managed MCP configuration sources at claim",
@@ -532,17 +543,6 @@
       "createdAt": "2026-11-10T16:47:23Z",
       "updatedAt": "2026-11-11T02:41:57Z",
       "mergedAt": "2026-11-11T02:41:57Z"
-    },
-    {
-      "repository": "multica-ai/multica",
-      "number": 9774,
-      "title": "fix(workflows): explain handoff enqueue decisions (BOYF-166)",
-      "url": "https://github.com/multica-ai/multica/pull/9774",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-10-31T19:22:33Z",
-      "updatedAt": "2026-11-10T16:57:12Z",
-      "mergedAt": null
     },
     {
       "repository": "multica-ai/multica",
