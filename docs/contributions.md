@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-05T10:47:50Z**。
+数据核验时间：**2026-12-06T10:27:30Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -12,6 +12,7 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
+| 开放 | [#12113 · feat\(docs\): remember resizable discussion panel width](https://github.com/multica-ai/multica/pull/12113) | 2026-12-05 | — |
 | 开放 | [#9774 · fix\(workflows\): explain handoff enqueue decisions \(BOYF-166\)](https://github.com/multica-ai/multica/pull/9774) | 2026-11-30 | — |
 | 开放 | [#11171 · fix\(daemon\): retain worktrees used by declared environments](https://github.com/multica-ai/multica/pull/11171) | 2026-11-25 | — |
 | 开放 | [#10093 · MUL-8738: fix\(issues\): retain queued description saves after closing peek](https://github.com/multica-ai/multica/pull/10093) | 2026-11-25 | — |

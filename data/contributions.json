@@ -1,10 +1,21 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-05T10:47:50Z",
+  "fetchedAt": "2026-12-06T10:27:30Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
+    {
+      "repository": "multica-ai/multica",
+      "number": 12113,
+      "title": "feat(docs): remember resizable discussion panel width",
+      "url": "https://github.com/multica-ai/multica/pull/12113",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-05T11:44:23Z",
+      "updatedAt": "2026-12-05T12:02:58Z",
+      "mergedAt": null
+    },
     {
       "repository": "python-injector/injector",
       "number": 333,
