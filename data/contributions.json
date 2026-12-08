@@ -1,10 +1,32 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-07T11:38:53Z",
+  "fetchedAt": "2026-12-08T13:18:35Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
+    {
+      "repository": "multica-ai/multica",
+      "number": 11222,
+      "title": "feat(projects): make execution source intent explicit",
+      "url": "https://github.com/multica-ai/multica/pull/11222",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-11-22T20:33:16Z",
+      "updatedAt": "2026-12-08T11:26:29Z",
+      "mergedAt": null
+    },
+    {
+      "repository": "multica-ai/multica",
+      "number": 10613,
+      "title": "fix(chat): keep deleted pending uploads removed after leaving chat",
+      "url": "https://github.com/multica-ai/multica/pull/10613",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-11-14T18:58:03Z",
+      "updatedAt": "2026-12-08T11:26:24Z",
+      "mergedAt": null
+    },
     {
       "repository": "multica-ai/multica",
       "number": 12113,
@@ -48,17 +70,6 @@
       "createdAt": "2026-11-25T17:25:45Z",
       "updatedAt": "2026-11-26T11:27:01Z",
       "mergedAt": "2026-11-26T11:27:01Z"
-    },
-    {
-      "repository": "vuejs/router",
-      "number": 2956,
-      "title": "feat(experimental): add scroll restoration context",
-      "url": "https://github.com/vuejs/router/pull/2956",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-25T21:25:05Z",
-      "updatedAt": "2026-11-26T07:24:19Z",
-      "mergedAt": null
     },
     {
       "repository": "multica-ai/multica",
@@ -139,17 +150,6 @@
     },
     {
       "repository": "multica-ai/multica",
-      "number": 10613,
-      "title": "fix(chat): keep deleted pending uploads removed after leaving chat",
-      "url": "https://github.com/multica-ai/multica/pull/10613",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-14T18:58:03Z",
-      "updatedAt": "2026-11-24T04:34:07Z",
-      "mergedAt": null
-    },
-    {
-      "repository": "multica-ai/multica",
       "number": 11179,
       "title": "feat(issues): advance review queue after completion with undo",
       "url": "https://github.com/multica-ai/multica/pull/11179",
@@ -180,17 +180,6 @@
       "createdAt": "2026-11-21T23:10:18Z",
       "updatedAt": "2026-11-23T04:12:07Z",
       "mergedAt": "2026-11-23T04:12:07Z"
-    },
-    {
-      "repository": "multica-ai/multica",
-      "number": 11222,
-      "title": "feat(projects): make execution source intent explicit",
-      "url": "https://github.com/multica-ai/multica/pull/11222",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-22T20:33:16Z",
-      "updatedAt": "2026-11-22T22:07:22Z",
-      "mergedAt": null
     },
     {
       "repository": "multica-ai/multica",

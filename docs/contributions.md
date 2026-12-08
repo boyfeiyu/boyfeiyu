@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-07T11:38:53Z**。
+数据核验时间：**2026-12-08T13:18:35Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -12,6 +12,8 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
+| 开放 | [#11222 · feat\(projects\): make execution source intent explicit](https://github.com/multica-ai/multica/pull/11222) | 2026-12-08 | — |
+| 开放 | [#10613 · fix\(chat\): keep deleted pending uploads removed after leaving chat](https://github.com/multica-ai/multica/pull/10613) | 2026-12-08 | — |
 | 开放 | [#12113 · feat\(docs\): remember resizable discussion panel width](https://github.com/multica-ai/multica/pull/12113) | 2026-12-05 | — |
 | 开放 | [#9774 · fix\(workflows\): explain handoff enqueue decisions \(BOYF-166\)](https://github.com/multica-ai/multica/pull/9774) | 2026-11-30 | — |
 | 开放 | [#11171 · fix\(daemon\): retain worktrees used by declared environments](https://github.com/multica-ai/multica/pull/11171) | 2026-11-25 | — |
@@ -20,11 +22,9 @@
 | 开放 | [#9989 · feat\(issues\): suggest recent issues when choosing a parent](https://github.com/multica-ai/multica/pull/9989) | 2026-11-25 | — |
 | 开放 | [#9972 · feat\(chat\): remember collapsed execution details preference](https://github.com/multica-ai/multica/pull/9972) | 2026-11-25 | — |
 | 已合并 | [#10786 · feat\(issues\): add sub-issues to the issue sidebar](https://github.com/multica-ai/multica/pull/10786) | 2026-11-25 | 2026-11-17 |
-| 开放 | [#10613 · fix\(chat\): keep deleted pending uploads removed after leaving chat](https://github.com/multica-ai/multica/pull/10613) | 2026-11-24 | — |
 | 开放 | [#11179 · feat\(issues\): advance review queue after completion with undo](https://github.com/multica-ai/multica/pull/11179) | 2026-11-24 | — |
 | 已合并 | [#11077 · feat\(cli\): persist daemon log rotation policy per profile \(BOYF-1051, MUL-9728\)](https://github.com/multica-ai/multica/pull/11077) | 2026-11-23 | 2026-11-23 |
 | 已合并 | [#11167 · fix: preserve idle filters when listing saved views](https://github.com/multica-ai/multica/pull/11167) | 2026-11-23 | 2026-11-23 |
-| 开放 | [#11222 · feat\(projects\): make execution source intent explicit](https://github.com/multica-ai/multica/pull/11222) | 2026-11-22 | — |
 | 开放 | [#11186 · feat\(issues\): persist published description selections](https://github.com/multica-ai/multica/pull/11186) | 2026-11-22 | — |
 | 已合并 | [#10949 · BOYF-1019 fix\(cli\): honor caller deadlines for attachment downloads \(MUL-9637\)](https://github.com/multica-ai/multica/pull/10949) | 2026-11-20 | 2026-11-20 |
 | 已合并 | [#10526 · fix\(cli\): preserve literal inline text](https://github.com/multica-ai/multica/pull/10526) | 2026-11-16 | 2026-11-16 |
@@ -76,20 +76,19 @@
 | 开放 | [#9743 · feat\(issues\): add project columns to swimlanes](https://github.com/multica-ai/multica/pull/9743) | 2026-11-01 | — |
 | 开放 | [#9782 · fix\(workflows\): clarify Default scope for issues without a project](https://github.com/multica-ai/multica/pull/9782) | 2026-11-01 | — |
 
-## [vuejs/router](https://github.com/vuejs/router)
-
-| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
-| :-- | :-- | :-- | :-- |
-| 开放 | [#2956 · feat\(experimental\): add scroll restoration context](https://github.com/vuejs/router/pull/2956) | 2026-11-26 | — |
-| 已合并 | [#2937 · docs: use non-capturing groups in nested regex \(fix \#2558\)](https://github.com/vuejs/router/pull/2937) | 2026-11-22 | 2026-11-22 |
-| 已合并 | [#2904 · fix\(matcher\): remove descendants of grouping records](https://github.com/vuejs/router/pull/2904) | 2026-11-16 | 2026-11-16 |
-
 ## [YunYouJun/air-conditioner](https://github.com/YunYouJun/air-conditioner)
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
 | 已合并 | [#191 · fix\(widget\): preserve state across DOM reconnections](https://github.com/YunYouJun/air-conditioner/pull/191) | 2026-11-26 | 2026-11-26 |
 | 已合并 | [#161 · 升级到React 18](https://github.com/YunYouJun/air-conditioner/pull/161) | 2022-11-24 | 2022-11-24 |
+
+## [vuejs/router](https://github.com/vuejs/router)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 已合并 | [#2937 · docs: use non-capturing groups in nested regex \(fix \#2558\)](https://github.com/vuejs/router/pull/2937) | 2026-11-22 | 2026-11-22 |
+| 已合并 | [#2904 · fix\(matcher\): remove descendants of grouping records](https://github.com/vuejs/router/pull/2904) | 2026-11-16 | 2026-11-16 |
 
 ## [tox-dev/filelock](https://github.com/tox-dev/filelock)
 
