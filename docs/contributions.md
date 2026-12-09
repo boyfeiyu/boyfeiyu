@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-08T13:18:35Z**。
+数据核验时间：**2026-12-09T14:57:01Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -38,7 +38,6 @@
 | 已合并 | [#10624 · fix\(cli\): preserve issue description when stdin is disabled \(MUL-9292\)](https://github.com/multica-ai/multica/pull/10624) | 2026-11-15 | 2026-11-15 |
 | 开放 | [#9781 · feat\(autopilot\): support finite schedule execution counts](https://github.com/multica-ai/multica/pull/9781) | 2026-11-15 | — |
 | 开放 | [#10023 · BOYF-531: feat\(autopilots\): share run-only execution log links](https://github.com/multica-ai/multica/pull/10023) | 2026-11-15 | — |
-| 开放 | [#10033 · feat\(desktop\): reopen closed tabs](https://github.com/multica-ai/multica/pull/10033) | 2026-11-15 | — |
 | 开放 | [#9740 · feat\(chat\): add project-linked chat discovery and filtering](https://github.com/multica-ai/multica/pull/9740) | 2026-11-13 | — |
 | 已合并 | [#10089 · fix\(issues\): preserve draft label edits during inline creation](https://github.com/multica-ai/multica/pull/10089) | 2026-11-13 | 2026-11-13 |
 | 开放 | [#10502 · feat\(desktop\): export bounded redacted diagnostics archives](https://github.com/multica-ai/multica/pull/10502) | 2026-11-12 | — |
@@ -160,7 +159,7 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#88 · Add opt-in operator token parsing](https://github.com/mattn/go-shellwords/pull/88) | 2026-11-24 | — |
+| 开放 | [#88 · Add opt-in operator token parsing](https://github.com/mattn/go-shellwords/pull/88) | 2026-12-08 | — |
 
 ## [numman-ali/openskills](https://github.com/numman-ali/openskills)
 
