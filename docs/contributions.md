@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-12T16:56:54Z**。
+数据核验时间：**2026-12-13T16:03:43Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -159,7 +159,7 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#88 · Add opt-in operator token parsing](https://github.com/mattn/go-shellwords/pull/88) | 2026-12-08 | — |
+| 开放 | [#88 · Add opt-in operator token parsing](https://github.com/mattn/go-shellwords/pull/88) | 2026-12-12 | — |
 
 ## [numman-ali/openskills](https://github.com/numman-ali/openskills)
 
