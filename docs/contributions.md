@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-16T13:30:23Z**。
+数据核验时间：**2026-12-17T08:30:34Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -12,11 +12,11 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
+| 开放 | [#11171 · fix\(daemon\): retain worktrees used by declared environments](https://github.com/multica-ai/multica/pull/11171) | 2026-12-16 | — |
 | 已合并 | [#10613 · fix\(chat\): keep deleted pending uploads removed after leaving chat](https://github.com/multica-ai/multica/pull/10613) | 2026-12-16 | 2026-12-16 |
 | 开放 | [#11222 · feat\(projects\): make execution source intent explicit](https://github.com/multica-ai/multica/pull/11222) | 2026-12-08 | — |
 | 开放 | [#12113 · feat\(docs\): remember resizable discussion panel width](https://github.com/multica-ai/multica/pull/12113) | 2026-12-05 | — |
 | 开放 | [#9774 · fix\(workflows\): explain handoff enqueue decisions \(BOYF-166\)](https://github.com/multica-ai/multica/pull/9774) | 2026-11-30 | — |
-| 开放 | [#11171 · fix\(daemon\): retain worktrees used by declared environments](https://github.com/multica-ai/multica/pull/11171) | 2026-11-25 | — |
 | 开放 | [#10093 · MUL-8738: fix\(issues\): retain queued description saves after closing peek](https://github.com/multica-ai/multica/pull/10093) | 2026-11-25 | — |
 | 开放 | [#10087 · fix\(issues\): track the title actually adopted by the editor](https://github.com/multica-ai/multica/pull/10087) | 2026-11-25 | — |
 | 开放 | [#9989 · feat\(issues\): suggest recent issues when choosing a parent](https://github.com/multica-ai/multica/pull/9989) | 2026-11-25 | — |
@@ -201,7 +201,7 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#1921 · fix: clean up manually refreshed bars during delay](https://github.com/tqdm/tqdm/pull/1921) | 2026-11-15 | — |
+| 开放 | [#1921 · fix: clean up manually refreshed bars during delay](https://github.com/tqdm/tqdm/pull/1921) | 2026-12-16 | — |
 
 ## [vitejs/vite](https://github.com/vitejs/vite)
 
