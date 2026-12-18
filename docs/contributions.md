@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-17T08:30:34Z**。
+数据核验时间：**2026-12-18T08:21:20Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -89,6 +89,19 @@
 | 已合并 | [#2937 · docs: use non-capturing groups in nested regex \(fix \#2558\)](https://github.com/vuejs/router/pull/2937) | 2026-11-22 | 2026-11-22 |
 | 已合并 | [#2904 · fix\(matcher\): remove descendants of grouping records](https://github.com/vuejs/router/pull/2904) | 2026-11-16 | 2026-11-16 |
 
+## [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 开放 | [#3541 · fix\(vue\): ignore stale async positioning results \(BOYF-294\)](https://github.com/floating-ui/floating-ui/pull/3541) | 2026-12-18 | — |
+| 已合并 | [#3542 · fix\(vue\): initialize populated element refs \(BOYF-314\)](https://github.com/floating-ui/floating-ui/pull/3542) | 2026-12-18 | 2026-12-18 |
+
+## [ohler55/ojg](https://github.com/ohler55/ojg)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 已合并 | [#354 · jp: make DelOne skip absent object keys](https://github.com/ohler55/ojg/pull/354) | 2026-12-17 | 2026-12-17 |
+
 ## [tox-dev/filelock](https://github.com/tox-dev/filelock)
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
@@ -105,10 +118,10 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
+| 开放 | [#2412 · Speed up repeated MemoryFileSystem walk listings](https://github.com/fsspec/filesystem_spec/pull/2412) | 2026-12-17 | — |
 | 开放 | [#2462 · Read committed SFTP files at their original paths in transactions](https://github.com/fsspec/filesystem_spec/pull/2462) | 2026-11-17 | — |
 | 开放 | [#2422 · Quote development install extras to prevent shell expansion](https://github.com/fsspec/filesystem_spec/pull/2422) | 2026-11-16 | — |
 | 开放 | [#2434 · Preserve cached prefixes when appending with multiple cache directories](https://github.com/fsspec/filesystem_spec/pull/2434) | 2026-11-12 | — |
-| 开放 | [#2412 · Speed up repeated MemoryFileSystem walk listings](https://github.com/fsspec/filesystem_spec/pull/2412) | 2026-11-01 | — |
 
 ## [mahmoud/boltons](https://github.com/mahmoud/boltons)
 
@@ -135,13 +148,6 @@
 | 开放 | [#86 · Add optional tabular output to LatexTableWriter](https://github.com/thombashi/pytablewriter/pull/86) | 2026-11-01 | — |
 | 开放 | [#85 · Add Confluence Wiki table writer](https://github.com/thombashi/pytablewriter/pull/85) | 2026-11-01 | — |
 
-## [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui)
-
-| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
-| :-- | :-- | :-- | :-- |
-| 开放 | [#3542 · fix\(vue\): initialize populated element refs \(BOYF-314\)](https://github.com/floating-ui/floating-ui/pull/3542) | 2026-11-02 | — |
-| 开放 | [#3541 · fix\(vue\): ignore stale async positioning results \(BOYF-294\)](https://github.com/floating-ui/floating-ui/pull/3541) | 2026-11-02 | — |
-
 ## [thombashi/pathvalidate](https://github.com/thombashi/pathvalidate)
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
@@ -149,11 +155,29 @@
 | 开放 | [#82 · Add opt-in length policies for filename and filepath sanitization](https://github.com/thombashi/pathvalidate/pull/82) | 2026-11-01 | — |
 | 开放 | [#81 · Recheck reserved filenames after trimming Windows edge spaces](https://github.com/thombashi/pathvalidate/pull/81) | 2026-11-01 | — |
 
+## [avast/retry-go](https://github.com/avast/retry-go)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 开放 | [#181 · feat: add typed result-based retries](https://github.com/avast/retry-go/pull/181) | 2026-12-17 | — |
+
+## [bojanz/currency](https://github.com/bojanz/currency)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 开放 | [#60 · Fix parsing of configured currency symbols](https://github.com/bojanz/currency/pull/60) | 2026-12-17 | — |
+
 ## [easychen/CookieCloud](https://github.com/easychen/CookieCloud)
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
 | 开放 | [#123 · 修复同步域名关键词留空时 Local Storage 不同步的问题](https://github.com/easychen/CookieCloud/pull/123) | 2026-03-04 | — |
+
+## [jarcoal/httpmock](https://github.com/jarcoal/httpmock)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 开放 | [#174 · fix: canonicalize HeaderExists header names](https://github.com/jarcoal/httpmock/pull/174) | 2026-12-18 | — |
 
 ## [mattn/go-shellwords](https://github.com/mattn/go-shellwords)
 
@@ -208,3 +232,9 @@
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
 | 开放 | [#24081 · fix\(ssr\): preserve in-flight module identity \(fix \#24046\)](https://github.com/vitejs/vite/pull/24081) | 2026-11-13 | — |
+
+## [zyedidia/generic](https://github.com/zyedidia/generic)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 开放 | [#79 · set: avoid skipping removals in intersection and aliased difference](https://github.com/zyedidia/generic/pull/79) | 2026-12-17 | — |

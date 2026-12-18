@@ -1,10 +1,98 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-17T08:30:34Z",
+  "fetchedAt": "2026-12-18T08:21:20Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
+    {
+      "repository": "jarcoal/httpmock",
+      "number": 174,
+      "title": "fix: canonicalize HeaderExists header names",
+      "url": "https://github.com/jarcoal/httpmock/pull/174",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-17T17:29:54Z",
+      "updatedAt": "2026-12-18T08:11:42Z",
+      "mergedAt": null
+    },
+    {
+      "repository": "floating-ui/floating-ui",
+      "number": 3541,
+      "title": "fix(vue): ignore stale async positioning results (BOYF-294)",
+      "url": "https://github.com/floating-ui/floating-ui/pull/3541",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-11-02T17:07:46Z",
+      "updatedAt": "2026-12-18T06:00:13Z",
+      "mergedAt": null
+    },
+    {
+      "repository": "floating-ui/floating-ui",
+      "number": 3542,
+      "title": "fix(vue): initialize populated element refs (BOYF-314)",
+      "url": "https://github.com/floating-ui/floating-ui/pull/3542",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-11-02T19:13:04Z",
+      "updatedAt": "2026-12-18T00:55:34Z",
+      "mergedAt": "2026-12-18T00:55:34Z"
+    },
+    {
+      "repository": "ohler55/ojg",
+      "number": 354,
+      "title": "jp: make DelOne skip absent object keys",
+      "url": "https://github.com/ohler55/ojg/pull/354",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-17T20:19:16Z",
+      "updatedAt": "2026-12-17T21:24:32Z",
+      "mergedAt": "2026-12-17T21:24:32Z"
+    },
+    {
+      "repository": "bojanz/currency",
+      "number": 60,
+      "title": "Fix parsing of configured currency symbols",
+      "url": "https://github.com/bojanz/currency/pull/60",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-17T19:16:48Z",
+      "updatedAt": "2026-12-17T19:16:48Z",
+      "mergedAt": null
+    },
+    {
+      "repository": "zyedidia/generic",
+      "number": 79,
+      "title": "set: avoid skipping removals in intersection and aliased difference",
+      "url": "https://github.com/zyedidia/generic/pull/79",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-17T17:56:05Z",
+      "updatedAt": "2026-12-17T17:56:05Z",
+      "mergedAt": null
+    },
+    {
+      "repository": "fsspec/filesystem_spec",
+      "number": 2412,
+      "title": "Speed up repeated MemoryFileSystem walk listings",
+      "url": "https://github.com/fsspec/filesystem_spec/pull/2412",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-10-31T14:46:32Z",
+      "updatedAt": "2026-12-17T17:00:47Z",
+      "mergedAt": null
+    },
+    {
+      "repository": "avast/retry-go",
+      "number": 181,
+      "title": "feat: add typed result-based retries",
+      "url": "https://github.com/avast/retry-go/pull/181",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-17T16:45:11Z",
+      "updatedAt": "2026-12-17T16:47:03Z",
+      "mergedAt": null
+    },
     {
       "repository": "multica-ai/multica",
       "number": 11171,
@@ -820,28 +908,6 @@
       "mergedAt": null
     },
     {
-      "repository": "floating-ui/floating-ui",
-      "number": 3542,
-      "title": "fix(vue): initialize populated element refs (BOYF-314)",
-      "url": "https://github.com/floating-ui/floating-ui/pull/3542",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-02T19:13:04Z",
-      "updatedAt": "2026-11-02T19:14:28Z",
-      "mergedAt": null
-    },
-    {
-      "repository": "floating-ui/floating-ui",
-      "number": 3541,
-      "title": "fix(vue): ignore stale async positioning results (BOYF-294)",
-      "url": "https://github.com/floating-ui/floating-ui/pull/3541",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-02T17:07:46Z",
-      "updatedAt": "2026-11-02T17:50:53Z",
-      "mergedAt": null
-    },
-    {
       "repository": "mahmoud/boltons",
       "number": 713,
       "title": "Fix semicolon escaping in query parameters (BOYF-258)",
@@ -982,17 +1048,6 @@
       "isDraft": false,
       "createdAt": "2026-11-01T06:50:43Z",
       "updatedAt": "2026-11-01T10:09:38Z",
-      "mergedAt": null
-    },
-    {
-      "repository": "fsspec/filesystem_spec",
-      "number": 2412,
-      "title": "Speed up repeated MemoryFileSystem walk listings",
-      "url": "https://github.com/fsspec/filesystem_spec/pull/2412",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-10-31T14:46:32Z",
-      "updatedAt": "2026-11-01T10:09:14Z",
       "mergedAt": null
     },
     {
