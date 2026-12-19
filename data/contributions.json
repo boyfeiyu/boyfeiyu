@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-18T08:21:20Z",
+  "fetchedAt": "2026-12-19T07:58:11Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
@@ -13,7 +13,7 @@
       "state": "OPEN",
       "isDraft": false,
       "createdAt": "2026-12-17T17:29:54Z",
-      "updatedAt": "2026-12-18T08:11:42Z",
+      "updatedAt": "2026-12-18T10:45:10Z",
       "mergedAt": null
     },
     {
@@ -24,7 +24,7 @@
       "state": "OPEN",
       "isDraft": false,
       "createdAt": "2026-11-02T17:07:46Z",
-      "updatedAt": "2026-12-18T06:00:13Z",
+      "updatedAt": "2026-12-18T09:33:56Z",
       "mergedAt": null
     },
     {
