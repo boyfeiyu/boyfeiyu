@@ -1,21 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-19T07:58:11Z",
+  "fetchedAt": "2026-12-20T08:15:42Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
-    {
-      "repository": "jarcoal/httpmock",
-      "number": 174,
-      "title": "fix: canonicalize HeaderExists header names",
-      "url": "https://github.com/jarcoal/httpmock/pull/174",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-12-17T17:29:54Z",
-      "updatedAt": "2026-12-18T10:45:10Z",
-      "mergedAt": null
-    },
     {
       "repository": "floating-ui/floating-ui",
       "number": 3541,

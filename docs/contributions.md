@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-19T07:58:11Z**。
+数据核验时间：**2026-12-20T08:15:42Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -172,12 +172,6 @@
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
 | 开放 | [#123 · 修复同步域名关键词留空时 Local Storage 不同步的问题](https://github.com/easychen/CookieCloud/pull/123) | 2026-03-04 | — |
-
-## [jarcoal/httpmock](https://github.com/jarcoal/httpmock)
-
-| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
-| :-- | :-- | :-- | :-- |
-| 开放 | [#174 · fix: canonicalize HeaderExists header names](https://github.com/jarcoal/httpmock/pull/174) | 2026-12-18 | — |
 
 ## [mattn/go-shellwords](https://github.com/mattn/go-shellwords)
 
