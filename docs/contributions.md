@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-24T08:55:01Z**。
+数据核验时间：**2026-12-25T09:04:35Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -161,12 +161,6 @@
 | :-- | :-- | :-- | :-- |
 | 开放 | [#181 · feat: add typed result-based retries](https://github.com/avast/retry-go/pull/181) | 2026-12-17 | — |
 
-## [bojanz/currency](https://github.com/bojanz/currency)
-
-| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
-| :-- | :-- | :-- | :-- |
-| 开放 | [#60 · Fix parsing of configured currency symbols](https://github.com/bojanz/currency/pull/60) | 2026-12-17 | — |
-
 ## [easychen/CookieCloud](https://github.com/easychen/CookieCloud)
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
@@ -184,12 +178,6 @@
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
 | 开放 | [#80 · feat: support installing skills from specific git branches and keep updates pinned](https://github.com/numman-ali/openskills/pull/80) | 2026-03-04 | — |
-
-## [pytest-dev/pytest](https://github.com/pytest-dev/pytest)
-
-| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
-| :-- | :-- | :-- | :-- |
-| 开放 | [#15313 · Expose a public traceback filter for custom test nodes](https://github.com/pytest-dev/pytest/pull/15313) | 2026-11-01 | — |
 
 ## [python-attrs/attrs](https://github.com/python-attrs/attrs)
 

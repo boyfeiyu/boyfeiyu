@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-24T08:55:01Z",
+  "fetchedAt": "2026-12-25T09:04:35Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
@@ -37,17 +37,6 @@
       "createdAt": "2026-12-17T20:19:16Z",
       "updatedAt": "2026-12-17T21:24:32Z",
       "mergedAt": "2026-12-17T21:24:32Z"
-    },
-    {
-      "repository": "bojanz/currency",
-      "number": 60,
-      "title": "Fix parsing of configured currency symbols",
-      "url": "https://github.com/bojanz/currency/pull/60",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-12-17T19:16:48Z",
-      "updatedAt": "2026-12-17T19:16:48Z",
-      "mergedAt": null
     },
     {
       "repository": "zyedidia/generic",
@@ -1004,17 +993,6 @@
       "isDraft": false,
       "createdAt": "2026-10-31T03:28:40Z",
       "updatedAt": "2026-11-01T10:10:54Z",
-      "mergedAt": null
-    },
-    {
-      "repository": "pytest-dev/pytest",
-      "number": 15313,
-      "title": "Expose a public traceback filter for custom test nodes",
-      "url": "https://github.com/pytest-dev/pytest/pull/15313",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-01T07:53:09Z",
-      "updatedAt": "2026-11-01T10:10:42Z",
       "mergedAt": null
     },
     {
