@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-25T09:04:35Z",
+  "fetchedAt": "2026-12-26T08:43:36Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
@@ -784,17 +784,6 @@
       "isDraft": false,
       "createdAt": "2026-11-02T14:42:23Z",
       "updatedAt": "2026-11-05T12:47:08Z",
-      "mergedAt": null
-    },
-    {
-      "repository": "multica-ai/multica",
-      "number": 9986,
-      "title": "feat(wakeups): add opt-in sub-issue report barrier",
-      "url": "https://github.com/multica-ai/multica/pull/9986",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-11-05T06:28:30Z",
-      "updatedAt": "2026-11-05T06:28:36Z",
       "mergedAt": null
     },
     {
