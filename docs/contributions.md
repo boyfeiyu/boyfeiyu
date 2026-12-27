@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-26T08:43:36Z**。
+数据核验时间：**2026-12-27T08:53:48Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -151,8 +151,8 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
+| 开放 | [#81 · Recheck reserved filenames after trimming Windows edge spaces](https://github.com/thombashi/pathvalidate/pull/81) | 2026-12-27 | — |
 | 开放 | [#82 · Add opt-in length policies for filename and filepath sanitization](https://github.com/thombashi/pathvalidate/pull/82) | 2026-11-01 | — |
-| 开放 | [#81 · Recheck reserved filenames after trimming Windows edge spaces](https://github.com/thombashi/pathvalidate/pull/81) | 2026-11-01 | — |
 
 ## [avast/retry-go](https://github.com/avast/retry-go)
 

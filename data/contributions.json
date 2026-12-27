@@ -1,10 +1,21 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-26T08:43:36Z",
+  "fetchedAt": "2026-12-27T08:53:48Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
+    {
+      "repository": "thombashi/pathvalidate",
+      "number": 81,
+      "title": "Recheck reserved filenames after trimming Windows edge spaces",
+      "url": "https://github.com/thombashi/pathvalidate/pull/81",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-10-30T18:07:28Z",
+      "updatedAt": "2026-12-27T00:14:51Z",
+      "mergedAt": null
+    },
     {
       "repository": "floating-ui/floating-ui",
       "number": 3541,
@@ -1026,17 +1037,6 @@
       "isDraft": false,
       "createdAt": "2026-11-01T10:03:11Z",
       "updatedAt": "2026-11-01T10:03:16Z",
-      "mergedAt": null
-    },
-    {
-      "repository": "thombashi/pathvalidate",
-      "number": 81,
-      "title": "Recheck reserved filenames after trimming Windows edge spaces",
-      "url": "https://github.com/thombashi/pathvalidate/pull/81",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-10-30T18:07:28Z",
-      "updatedAt": "2026-11-01T02:26:20Z",
       "mergedAt": null
     },
     {
