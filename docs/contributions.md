@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-27T08:53:48Z**。
+数据核验时间：**2026-12-28T09:52:40Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -12,13 +12,13 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#11171 · fix\(daemon\): retain worktrees used by declared environments](https://github.com/multica-ai/multica/pull/11171) | 2026-12-16 | — |
+| 开放 | [#14006 · fix\(skills\): skip byte-unsafe supporting files in raw imports](https://github.com/multica-ai/multica/pull/14006) | 2026-12-28 | — |
+| 开放 | [#14001 · feat\(auth\): deliver self-hosted login codes via HTTPS webhook](https://github.com/multica-ai/multica/pull/14001) | 2026-12-28 | — |
+| 开放 | [#9856 · fix\(cli\): include profile and server context in workspace 404 errors](https://github.com/multica-ai/multica/pull/9856) | 2026-12-28 | — |
 | 已合并 | [#10613 · fix\(chat\): keep deleted pending uploads removed after leaving chat](https://github.com/multica-ai/multica/pull/10613) | 2026-12-16 | 2026-12-16 |
 | 开放 | [#11222 · feat\(projects\): make execution source intent explicit](https://github.com/multica-ai/multica/pull/11222) | 2026-12-08 | — |
 | 开放 | [#12113 · feat\(docs\): remember resizable discussion panel width](https://github.com/multica-ai/multica/pull/12113) | 2026-12-05 | — |
 | 开放 | [#9774 · fix\(workflows\): explain handoff enqueue decisions \(BOYF-166\)](https://github.com/multica-ai/multica/pull/9774) | 2026-11-30 | — |
-| 开放 | [#10093 · MUL-8738: fix\(issues\): retain queued description saves after closing peek](https://github.com/multica-ai/multica/pull/10093) | 2026-11-25 | — |
-| 开放 | [#10087 · fix\(issues\): track the title actually adopted by the editor](https://github.com/multica-ai/multica/pull/10087) | 2026-11-25 | — |
 | 开放 | [#9989 · feat\(issues\): suggest recent issues when choosing a parent](https://github.com/multica-ai/multica/pull/9989) | 2026-11-25 | — |
 | 开放 | [#9972 · feat\(chat\): remember collapsed execution details preference](https://github.com/multica-ai/multica/pull/9972) | 2026-11-25 | — |
 | 已合并 | [#10786 · feat\(issues\): add sub-issues to the issue sidebar](https://github.com/multica-ai/multica/pull/10786) | 2026-11-25 | 2026-11-17 |
@@ -68,7 +68,6 @@
 | 已合并 | [#9829 · fix\(views\): preserve IME input in filters, title rename and find \(MUL-8509\)](https://github.com/multica-ai/multica/pull/9829) | 2026-11-04 | 2026-11-04 |
 | 已合并 | [#9831 · MUL-8511: fix\(views\): preserve scalar property drafts during live updates \(BOYF-301\)](https://github.com/multica-ai/multica/pull/9831) | 2026-11-04 | 2026-11-04 |
 | 已合并 | [#9811 · fix\(cli\): acknowledge label attachment without returned labels \(BOYF-256\) MUL-8494](https://github.com/multica-ai/multica/pull/9811) | 2026-11-04 | 2026-11-04 |
-| 开放 | [#9856 · fix\(cli\): include profile and server context in workspace 404 errors](https://github.com/multica-ai/multica/pull/9856) | 2026-11-03 | — |
 | 已合并 | [#9778 · MUL-8453: fix\(daemon\): retry tasks interrupted by shutdown](https://github.com/multica-ai/multica/pull/9778) | 2026-11-02 | 2026-11-02 |
 | 已合并 | [#9787 · MUL-8462: fix\(cli\): preserve literal issue attachment paths](https://github.com/multica-ai/multica/pull/9787) | 2026-11-02 | 2026-11-02 |
 | 开放 | [#9743 · feat\(issues\): add project columns to swimlanes](https://github.com/multica-ai/multica/pull/9743) | 2026-11-01 | — |
@@ -151,7 +150,7 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#81 · Recheck reserved filenames after trimming Windows edge spaces](https://github.com/thombashi/pathvalidate/pull/81) | 2026-12-27 | — |
+| 开放 | [#81 · Recheck reserved filenames after trimming Windows edge spaces](https://github.com/thombashi/pathvalidate/pull/81) | 2026-12-28 | — |
 | 开放 | [#82 · Add opt-in length policies for filename and filepath sanitization](https://github.com/thombashi/pathvalidate/pull/82) | 2026-11-01 | — |
 
 ## [avast/retry-go](https://github.com/avast/retry-go)
@@ -178,11 +177,17 @@
 | :-- | :-- | :-- | :-- |
 | 开放 | [#80 · feat: support installing skills from specific git branches and keep updates pinned](https://github.com/numman-ali/openskills/pull/80) | 2026-03-04 | — |
 
+## [pypa/packaging](https://github.com/pypa/packaging)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 开放 | [#1667 · Normalize Pylock artifact hash mappings](https://github.com/pypa/packaging/pull/1667) | 2026-12-27 | — |
+
 ## [python-attrs/attrs](https://github.com/python-attrs/attrs)
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#1659 · Fix initializer metadata shadowing by valid parameter names](https://github.com/python-attrs/attrs/pull/1659) | 2026-11-14 | — |
+| 开放 | [#1659 · Fix initializer metadata shadowing by valid parameter names](https://github.com/python-attrs/attrs/pull/1659) | 2026-12-27 | — |
 
 ## [simonw/llm](https://github.com/simonw/llm)
 
@@ -206,13 +211,19 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#1921 · fix: clean up manually refreshed bars during delay](https://github.com/tqdm/tqdm/pull/1921) | 2026-12-16 | — |
+| 开放 | [#1921 · fix: clean up manually refreshed bars during delay](https://github.com/tqdm/tqdm/pull/1921) | 2026-12-27 | — |
 
 ## [vitejs/vite](https://github.com/vitejs/vite)
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
 | 开放 | [#24081 · fix\(ssr\): preserve in-flight module identity \(fix \#24046\)](https://github.com/vitejs/vite/pull/24081) | 2026-11-13 | — |
+
+## [vueuse/vueuse](https://github.com/vueuse/vueuse)
+
+| 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
+| :-- | :-- | :-- | :-- |
+| 开放 | [#5777 · fix\(useWakeLock\): release cancelled and superseded acquisitions](https://github.com/vueuse/vueuse/pull/5777) | 2026-12-27 | — |
 
 ## [zyedidia/generic](https://github.com/zyedidia/generic)
 
