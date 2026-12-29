@@ -1,21 +1,10 @@
 {
   "schemaVersion": 1,
   "username": "boyfeiyu",
-  "fetchedAt": "2026-12-28T09:52:40Z",
+  "fetchedAt": "2026-12-29T09:40:30Z",
   "scope": "Authored public PRs in repositories not owned by boyfeiyu; OPEN and MERGED only. Closed unmerged PRs are excluded.",
   "source": "https://api.github.com/graphql",
   "pullRequests": [
-    {
-      "repository": "multica-ai/multica",
-      "number": 14006,
-      "title": "fix(skills): skip byte-unsafe supporting files in raw imports",
-      "url": "https://github.com/multica-ai/multica/pull/14006",
-      "state": "OPEN",
-      "isDraft": false,
-      "createdAt": "2026-12-28T02:45:01Z",
-      "updatedAt": "2026-12-28T04:07:44Z",
-      "mergedAt": null
-    },
     {
       "repository": "thombashi/pathvalidate",
       "number": 81,

@@ -1,6 +1,6 @@
 # 公开开源贡献 / Public contributions
 
-数据核验时间：**2026-12-28T09:52:40Z**。
+数据核验时间：**2026-12-29T09:40:30Z**。
 
 来源：GitHub GraphQL `user(login: "boyfeiyu").pullRequests`，逐页读取至末页。
 口径：本人发起、公开、仓库所有者不是 boyfeiyu、状态为已合并或开放（含草稿）的 PR。
@@ -12,7 +12,6 @@
 
 | 状态 | 具体贡献 / PR 原始标题 | 最近更新（UTC） | 合并日期（UTC） |
 | :-- | :-- | :-- | :-- |
-| 开放 | [#14006 · fix\(skills\): skip byte-unsafe supporting files in raw imports](https://github.com/multica-ai/multica/pull/14006) | 2026-12-28 | — |
 | 开放 | [#14001 · feat\(auth\): deliver self-hosted login codes via HTTPS webhook](https://github.com/multica-ai/multica/pull/14001) | 2026-12-28 | — |
 | 开放 | [#9856 · fix\(cli\): include profile and server context in workspace 404 errors](https://github.com/multica-ai/multica/pull/9856) | 2026-12-28 | — |
 | 已合并 | [#10613 · fix\(chat\): keep deleted pending uploads removed after leaving chat](https://github.com/multica-ai/multica/pull/10613) | 2026-12-16 | 2026-12-16 |
